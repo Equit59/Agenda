@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:33:09+00:00",
+ "updated": "2026-12-04T07:54:20+00:00",
  "events": [
   {
    "id": "Cours-232079-3-TREHOUT_LOIS-Index-Education",
@@ -2838,9 +2838,9 @@
   },
   {
    "id": "Cours-233529-27-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - Cours",
+   "title": "Dynamique des solides - NICLAEYS - Cours",
    "location": "Amphi L. de VINC",
-   "description": "Matière : Dynamique des solides\nSalle : Amphi L. de VINC\nType : Cours",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : Amphi L. de VINC\nType : Cours",
    "start": "2027-02-15T08:00:00+01:00",
    "end": "2027-02-15T10:00:00+01:00",
    "allDay": false
@@ -2955,9 +2955,9 @@
   },
   {
    "id": "Cours-233530-27-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - CB Ens",
+   "title": "Dynamique des solides - NICLAEYS - CB Ens",
    "location": "Amphi L. de VINC",
-   "description": "Matière : Dynamique des solides\nSalle : Amphi L. de VINC\nType : CB Ens",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : Amphi L. de VINC\nType : CB Ens",
    "start": "2027-02-18T09:00:00+01:00",
    "end": "2027-02-18T10:00:00+01:00",
    "allDay": false
@@ -3027,9 +3027,9 @@
   },
   {
    "id": "Cours-233533-28-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - TD",
+   "title": "Dynamique des solides - NICLAEYS - TD",
    "location": "J-104",
-   "description": "Matière : Dynamique des solides\nSalle : J-104\nType : TD",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : J-104\nType : TD",
    "start": "2027-02-22T13:30:00+01:00",
    "end": "2027-02-22T15:30:00+01:00",
    "allDay": false
@@ -3072,9 +3072,9 @@
   },
   {
    "id": "Cours-233531-28-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - Cours",
+   "title": "Dynamique des solides - NICLAEYS - Cours",
    "location": "Amphi L. de VINC",
-   "description": "Matière : Dynamique des solides\nSalle : Amphi L. de VINC\nType : Cours",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : Amphi L. de VINC\nType : Cours",
    "start": "2027-02-23T13:30:00+01:00",
    "end": "2027-02-23T15:30:00+01:00",
    "allDay": false
@@ -3261,9 +3261,9 @@
   },
   {
    "id": "Cours-233535-30-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - TD",
+   "title": "Dynamique des solides - NICLAEYS - TD",
    "location": "J-102",
-   "description": "Matière : Dynamique des solides\nSalle : J-102\nType : TD",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : J-102\nType : TD",
    "start": "2027-03-10T08:00:00+01:00",
    "end": "2027-03-10T10:00:00+01:00",
    "allDay": false
@@ -3432,9 +3432,9 @@
   },
   {
    "id": "Cours-233540-31-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - TD",
+   "title": "Dynamique des solides - NICLAEYS - TD",
    "location": "J-104",
-   "description": "Matière : Dynamique des solides\nSalle : J-104\nType : TD",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : J-104\nType : TD",
    "start": "2027-03-17T08:00:00+01:00",
    "end": "2027-03-17T10:00:00+01:00",
    "allDay": false
@@ -3522,9 +3522,9 @@
   },
   {
    "id": "Cours-233542-32-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - TD",
+   "title": "Dynamique des solides - NICLAEYS - TD",
    "location": "J-101",
-   "description": "Matière : Dynamique des solides\nSalle : J-101\nType : TD",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : J-101\nType : TD",
    "start": "2027-03-22T08:00:00+01:00",
    "end": "2027-03-22T10:00:00+01:00",
    "allDay": false
@@ -3702,9 +3702,9 @@
   },
   {
    "id": "Cours-233548-33-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - Cours",
+   "title": "Dynamique des solides - NICLAEYS - Cours",
    "location": "Amphi L. de VINC",
-   "description": "Matière : Dynamique des solides\nSalle : Amphi L. de VINC\nType : Cours",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : Amphi L. de VINC\nType : Cours",
    "start": "2027-03-31T10:15:00+02:00",
    "end": "2027-03-31T12:15:00+02:00",
    "allDay": false
@@ -3774,9 +3774,9 @@
   },
   {
    "id": "Cours-233550-34-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - TD",
+   "title": "Dynamique des solides - NICLAEYS - TD",
    "location": "I-102",
-   "description": "Matière : Dynamique des solides\nSalle : I-102\nType : TD",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : I-102\nType : TD",
    "start": "2027-04-05T08:00:00+02:00",
    "end": "2027-04-05T10:00:00+02:00",
    "allDay": false
@@ -3900,9 +3900,9 @@
   },
   {
    "id": "Cours-252800-34-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - CB Surv",
+   "title": "Dynamique des solides - NICLAEYS - CB Surv",
    "location": "Amphi L. de VINC",
-   "description": "Matière : Dynamique des solides\nSalle : Amphi L. de VINC\nType : CB Surv",
+   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : Amphi L. de VINC\nType : CB Surv",
    "start": "2027-04-09T15:45:00+02:00",
    "end": "2027-04-09T17:45:00+02:00",
    "allDay": false
