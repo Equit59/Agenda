@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:54:20+00:00",
+ "updated": "2026-12-07T15:16:55+00:00",
  "events": [
   {
    "id": "Cours-232079-3-TREHOUT_LOIS-Index-Education",
@@ -2218,8 +2218,8 @@
   {
    "id": "Cours-234191-22-TREHOUT_LOIS-Index-Education",
    "title": "Résistance des matériaux - NICLAEYS - Cours",
-   "location": "",
-   "description": "Matière : Résistance des matériaux\nEnseignant : NICLAEYS\nType : Cours",
+   "location": "Amphi L. de VINC",
+   "description": "Matière : Résistance des matériaux\nEnseignant : NICLAEYS\nSalle : Amphi L. de VINC\nType : Cours",
    "start": "2027-01-14T10:15:00+01:00",
    "end": "2027-01-14T12:15:00+01:00",
    "allDay": false
@@ -2834,15 +2834,6 @@
    "description": "Matière : Ondes\nSalle : I-102\nType : Séminaire",
    "start": "2027-02-12T15:45:00+01:00",
    "end": "2027-02-12T17:45:00+01:00",
-   "allDay": false
-  },
-  {
-   "id": "Cours-233529-27-TREHOUT_LOIS-Index-Education",
-   "title": "Dynamique des solides - NICLAEYS - Cours",
-   "location": "Amphi L. de VINC",
-   "description": "Matière : Dynamique des solides\nEnseignant : NICLAEYS\nSalle : Amphi L. de VINC\nType : Cours",
-   "start": "2027-02-15T08:00:00+01:00",
-   "end": "2027-02-15T10:00:00+01:00",
    "allDay": false
   },
   {
