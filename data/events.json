@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:16:55+00:00",
+ "updated": "2026-12-08T16:41:42+00:00",
  "events": [
   {
    "id": "Cours-232079-3-TREHOUT_LOIS-Index-Education",
@@ -2258,6 +2258,15 @@
    "description": "Matière : Anglais\nSalle : J-105\nMémo : REPARATION RATTRAPAGE\nType : CB Surv",
    "start": "2027-01-18T13:30:00+01:00",
    "end": "2027-01-18T15:30:00+01:00",
+   "allDay": false
+  },
+  {
+   "id": "Cours-254420-23-TREHOUT_LOIS-Index-Education",
+   "title": "CONFERENCE - \"Le consultant augmenté\" par CGI + AFTERWORK - Ecole centrale Lille - Réunion",
+   "location": "",
+   "description": "Matière : CONFERENCE\nMémo : \"Le consultant augmenté\" par CGI + AFTERWORK - Ecole centrale Lille\nType : Réunion",
+   "start": "2027-01-18T18:00:00+01:00",
+   "end": "2027-01-18T20:30:00+01:00",
    "allDay": false
   },
   {
